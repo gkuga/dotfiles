@@ -66,9 +66,8 @@ Notes on the packages step:
   `brew install --cask --adopt <cask>`. Never `brew uninstall --cask` an app you
   want to keep: it deletes the app.
 - Optional extras (hardware, build and project-specific tools, the Android SDK
-  for Flutter): `brew bundle --file=packages/Brewfile.extra`. It declares its
-  third-party taps as trusted; "tap is not trusted" warnings on the first run
-  can be ignored.
+  for Flutter): `brew bundle --file=packages/Brewfile.extra`. It uses no
+  third-party taps.
 
 ## 3. Keys and machine-specific settings
 

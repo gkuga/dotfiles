@@ -3,8 +3,8 @@
 #
 #   brew bundle --file=packages/Brewfile.extra
 #
-# Homebrew refuses to load formulae from third-party taps that are not trusted,
-# so those taps are declared with `trusted: true` below.
+# Only Homebrew's own repositories: no third-party taps, whose maintainers
+# would have to be trusted with code that runs on this Mac.
 
 # Hardware, embedded and FPGA
 brew "qemu"
@@ -16,10 +16,6 @@ brew "dosfstools"
 brew "mtools"
 brew "blueutil"
 brew "mosquitto"
-# The toolchain includes binutils; the separate arm-linux-gnueabihf-binutils
-# formula would fight it over the arm-linux-gnueabihf-* links.
-tap "messense/macos-cross-toolchains", trusted: true
-brew "messense/macos-cross-toolchains/arm-unknown-linux-gnueabihf"
 
 # Build tools and libraries (for building software from source)
 brew "cmake"
@@ -54,7 +50,3 @@ cask "android-commandlinetools"
 
 # Network
 brew "unbound"
-
-# Services with their own taps
-tap "emqx/mqttx", trusted: true
-brew "emqx/mqttx/mqttx-cli"
