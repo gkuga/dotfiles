@@ -103,9 +103,7 @@ that access the adoption fails halfway, as above.
 
 Hardware, build and project-specific tools are in `packages/Brewfile.extra`
 (not installed by `install.sh`). This Mac already has them; to keep them
-managed, run it as well. It declares its third-party taps as trusted; on the
-first run, "Cannot check whether ... is outdated because its tap is not
-trusted" warnings still appear and can be ignored.
+managed, run it as well. It uses no third-party taps.
 
 ```sh
 git show origin/main:packages/Brewfile.extra > /tmp/Brewfile.extra
